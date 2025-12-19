@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fitness Information App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Fitness Information System</h1>
+
+  <div id="authSection" class="auth">
+
+    <div class="box">
+      <h2>Register</h2>
+      <input id="regUser" placeholder="Username">
+      <input id="regPass" type="password" placeholder="Password">
+      <button class="green" onclick="register()">Register</button>
+    </div>
+
+    <div class="box">
+      <h2>Sign In</h2>
+      <input id="loginUser" placeholder="Username">
+      <input id="loginPass" type="password" placeholder="Password">
+      <button class="blue" onclick="login()">Sign In</button>
+      <button class="link" onclick="forgotPassword()">Forgot Password?</button>
+    </div>
+
+  </div>
+
+  <div id="fitnessSection" class="hidden">
+
+    <div class="header">
+      <h2>Muscle Information</h2>
+      <button class="red" onclick="logout()">Sign Out</button>
+    </div>
+
+    <div id="fitnessGrid" class="grid"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
